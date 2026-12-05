@@ -7,6 +7,7 @@ const qs = new URLSearchParams(location.search), TEST = qs.get('test');
 const [sc, g] = canvas(W, H), [gc, e] = canvas(W, H), [ovc, ov] = canvas(W, H);
 const post = makePost(document.getElementById('gl'));
 for (const f of ['italic 800 60px Kanit', 'italic 900 60px Kanit', '600 40px "Barlow SC"', '700 40px "Barlow SC"', '500 40px "Cormorant SC"']) await document.fonts.load(f);
+await document.fonts.load('700 40px Manjari', 'അആഇ');
 const D = await (await fetch('voice/dur.json')).json(), SP = spans(TL, D);
 const mod = TEST ? await import('./test.js') : await import('./shots.js');
 if (!TEST) await mod.setup({ TL, D });

@@ -259,7 +259,7 @@ const SH = {
   end(t, g, e) {
     const [a] = R_('end'), u = U('end', t); show(g, e, A.sky, { z: 1, y: 960 });
     g.fillStyle = '#fff8d8'; star(g, 540, 360, 40); e.fillStyle = '#ffe890'; star(e, 540, 360, 60); flare(e, 540, 360, .8, '#ffe8a0');
-    const names = ['With love from', 'Pappa & Mummy', 'Ilu & Annleethu', 'Raymond & Anila', 'Reynold', 'and your little sister Nevaya'];
+    const names = ['With love from', 'Pappa & Mummy', 'Ilu & Ann Leethu', 'Raymond & Anila', 'Reynold', 'and your little sister Nevaya'];
     names.forEach((s, i) => { const k = seg(t, a + .3 + i * .5, a + .8 + i * .5); if (k <= 0) return; g.save(); g.globalAlpha = k; g.textAlign = 'center'; g.font = i === 0 ? 'italic 600 46px "Barlow SC"' : '700 58px "Barlow SC"'; g.fillStyle = i === 0 ? '#c8d0ff' : '#fff4d0'; g.fillText(s, W / 2, 640 + i * 96); g.restore(); });
     if (t > a + 3.8) { const k = seg(t, a + 3.8, a + 4.4); g.save(); g.globalAlpha = k; chrome(g, e, '05 · 12 · 2026', W / 2, 1320, 90, GOLD); g.restore(); }
     for (let i = 0; i < 4; i++) heart(g, 240 + i * 200, 1480 + Math.sin(st(t) * 3 + i) * 14, 1.6, rgba('#ff6a9a', seg(t, a + 4.4, a + 5)));

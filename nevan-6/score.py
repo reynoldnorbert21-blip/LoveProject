@@ -6,7 +6,7 @@ from core.audio.sfx import SR, add, limit, compress, noise, bp, lp, hp, click, w
 DUR = 149.0; N = int(DUR * SR) + SR; S.seed(6); rng = np.random.default_rng(6)
 SH = dict(intro=0, wedding=7.2, birth=16.4, grand=25.6, sgcall=32.0, sing=39.2, aus=49.4, nevaya=60.4, rwed=69.8, calls=80.4, xmas=90.2, roar=96.6, school=105.0, bday=112.6, end=141.0)
 LINES = {'n01': 1.2, 'n02': 7.8, 'n03': 17.0, 'n04': 26.0, 'n05': 32.4, 'n06': 39.8, 'n07': 50.0, 'n08': 61.0, 'n09': 70.4, 'n10': 81.0, 'n11': 90.8, 'n12': 97.2, 'n13': 105.6, 'n14': 114.6}
-ROAR, BLOW, HB = 102.6, 124.6, 125.6
+ROAR, BLOW, HB = 103.5, 124.6, 125.6
 m = []
 def N_(t, inst, p, d, v, pan=0., g=1.):
     if 0 <= t < DUR: m.append((t, inst, p, d, v, pan, g))
